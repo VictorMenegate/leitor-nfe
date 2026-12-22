@@ -1,0 +1,8 @@
+{ "telas": [
+  { "nome": "inicio", "rota": "/" },
+  { "nome": "notas", "rota": "/notas" },
+  { "nome": "nota", "rota": "/notas?situacao=pendente&direcao=entrada", "clicar": "a.doc" },
+  { "nome": "numeracao", "rota": "/numeracao" },
+  { "nome": "cfop", "rota": "/cfop" },
+  { "nome": "importar", "rota": "/importar" }
+] }
